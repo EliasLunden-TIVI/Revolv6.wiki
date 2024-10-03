@@ -1,15 +1,15 @@
-# The Basics
+# Actions
 
 
 ### Round based russian roulette... You and the dealer... At his mercy
 
 
 
-
+## FIRING
 
 * `6` Revolving chambers... `5` empty. `1` live. Your calls to make.
 * Fire the `revolver`, reset the `cylinder` via spinning it again or stand up and walk away with your life.
-* Chance of different outcomes listed down bellow 
+* Chance of death and life as more rounds pass without `RE-SPINNING` listed down bellow 
 
 > [!NOTE]
 > **These are rough estimates without exact decimals!** 
