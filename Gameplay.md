@@ -37,6 +37,10 @@
 ``` Python 
 Money >= 50 * Multiplier
 ```
+* If the player lacks the needed `Money` dialogue will ensue and the round will continue as normal.
 
+``` Python
+else: print("- Hey dipshit... you dont have enough money to reroll. A man laughs behind you. Seemingly the big boss of this place...")
+```
 
 
