@@ -42,5 +42,9 @@ Money >= 50 * Multiplier
 ``` Python
 else: print("- Hey dipshit... you dont have enough money to reroll. A man laughs behind you. Seemingly the big boss of this place...")
 ```
+## ACT - STOP
 
+
+
+## ACT - DRAW
 
