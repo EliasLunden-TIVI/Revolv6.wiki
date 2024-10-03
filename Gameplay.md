@@ -7,5 +7,8 @@ Round based russian roulette...
 ***
 
 
-* Five empty chambers. One live. Your call to make.
+* `6` Revolving chambers... `5` empty. `1` live. Your call to make.
+
+
+| --- ||
 
