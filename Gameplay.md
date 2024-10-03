@@ -10,5 +10,12 @@ Round based russian roulette...
 * `6` Revolving chambers... `5` empty. `1` live. Your call to make.
 
 
-| --- ||
+| Round | Chance to live | Chance to die |
+| --- | --- | --- |
+| `1` | 83% | 17% |
+| `2` | 80% | 20% |
+| `3` | 75% | 25% |
+| `4` | 66% | 33%|
+| `5` | 50% | 50% |
+| `6` | 0% | 100% |
 
