@@ -1,0 +1,1 @@
+### Live revolves around six. Six who get to control the world powers. Six who get to live another day
