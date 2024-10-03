@@ -26,6 +26,6 @@
 | `6` | 0% | 100% |
 
 
-Chances are reset once player decides to `RE-ROLL` 
-
+* Chances are reset once player decides to `RE-ROLL` 
+* Note that the sixth round without `RE-ROLL` has a `100%` chance of death
 
