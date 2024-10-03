@@ -1,7 +1,7 @@
 # The Basics
 
 
-Round based russian roulette... You and the dealer... At his mercy
+### Round based russian roulette... You and the dealer... At his mercy
 
 
 
@@ -9,7 +9,8 @@ Round based russian roulette... You and the dealer... At his mercy
 
 * `6` Revolving chambers... `5` empty. `1` live. Your call to make.
 
-Chance of different outcomes listed down bellow (Rough aproximate)
+* Chance of different outcomes listed down bellow 
+
 
 | Round | Chance to live | Chance to die |
 | --- | --- | --- |
