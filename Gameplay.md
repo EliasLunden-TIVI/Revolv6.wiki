@@ -5,7 +5,7 @@
 
 
 
-## SHOOT / FIRE
+## ACT - SHOOT / FIRE
 
 * `6` Revolving chambers... `5` empty. `1` live. Your calls to make.
 * Fire the `revolver`, reset the `cylinder` via spinning it again or stand up and walk away with your life.
@@ -28,4 +28,15 @@
 
 * Chances are reset once player decides to `RE-ROLL` 
 * Note that the sixth round without `RE-ROLL` has a `100%` chance of death
+
+
+## ACT - RE-ROLL
+
+* The player at any moment in a round can RE-ROLL the cylinder, reseting the chaneces and continiung the round.
+* `RE-ROLL`I:ing cost is calculated by the following line:
+``` Python 
+Money >= 50 * Multiplier
+```
+
+
 
