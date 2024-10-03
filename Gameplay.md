@@ -1,13 +1,11 @@
 # The Basics
 
 
-Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum
-Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum
-Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum
+Round based russian roulette...
 
 
 ***
 
 
-* Lorem ipsum Lorem ipsum Lorem ipsum Lorem ipsum 
+* Five empty chambers. One live. Your call to make.
 
