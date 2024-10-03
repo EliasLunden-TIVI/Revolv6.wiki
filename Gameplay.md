@@ -1,7 +1,7 @@
 # The Basics
 
 
-Round based russian roulette...
+Round based russian roulette... You and the dealer... At his mercy
 
 
 ***
