@@ -11,6 +11,10 @@
 
 * Chance of different outcomes listed down bellow 
 
+> [!NOTE]
+> **These are rough estimates without exact decimals!** 
+
+> _Propper, exact chances can be found via `1/5` chance calc._
 
 | Round | Chance to live | Chance to die |
 | --- | --- | --- |
