@@ -5,7 +5,7 @@
 
 
 
-## FIRING
+## SHOOT / FIRE
 
 * `6` Revolving chambers... `5` empty. `1` live. Your calls to make.
 * Fire the `revolver`, reset the `cylinder` via spinning it again or stand up and walk away with your life.
