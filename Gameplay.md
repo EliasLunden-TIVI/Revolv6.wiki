@@ -1,7 +1,7 @@
 # Actions
 
 
-### Round based russian roulette... You and the dealer... At his mercy
+**Round based russian roulette... You and the dealer... At his mercy**
 
 
 
